@@ -1,0 +1,45 @@
+{
+  "formatVersion": 2,
+  "updatedUtc": "2026-11-11T00:00:00+00:00",
+  "banks": [
+    {
+      "id": "dce-generic-roles-2026.3",
+      "familyId": "dce-generic-roles",
+      "releaseVersion": "2026.3",
+      "name": "DCE Generic Roles 2026.3",
+      "file": "DCE_Generic_Roles_2026_3.dce-bank.zip",
+      "archiveBytes": 11064,
+      "sha256": "1f0afe83224499e2ebd8813cc0e91007083900f124f1789a7684951c5234b74b",
+      "minimumDceVersion": "2026.3",
+      "language": "fr-en",
+      "descriptionFr": "Deux rôles génériques 8x8 et 32x32 sans identité matérielle, réseau ni abonnement.",
+      "descriptionEn": "Two generic 8x8 and 32x32 roles without hardware identity, network settings or subscriptions."
+    },
+    {
+      "id": "dce-community-devices-2026.3",
+      "familyId": "dce-community-devices",
+      "releaseVersion": "2026.3.1",
+      "name": "DCE Community Devices 2026.3.1",
+      "file": "DCE_Community_Devices_2026_3.dce-bank.zip",
+      "archiveBytes": 13811451,
+      "sha256": "9a5475238dc93c724a8d93492558e33df98d30308d2c144e73db2006871fd257",
+      "minimumDceVersion": "2026.3",
+      "language": "fr-en",
+      "descriptionFr": "80 modèles assainis : 53 testés sur matériel et 27 validés structurellement, sans identité, réseau, flow ni abonnement.",
+      "descriptionEn": "80 sanitized templates: 53 hardware-tested and 27 structurally validated, without identity, network settings, flows, or subscriptions."
+    },
+    {
+      "id": "dce-legacy-xml-2.1-models",
+      "familyId": "dce-legacy-xml-2.1-models",
+      "releaseVersion": "2027.2.3",
+      "name": "DCE Legacy XML 2.1 Models",
+      "file": "DCE_Legacy_XML_2_1_Models.dce-bank.zip",
+      "archiveBytes": 10527,
+      "sha256": "0c0437ab55a776678cac14fcb9f9d0a0fdb5450bf3f796a626cdcb6917d29a2e",
+      "minimumDceVersion": "2027.2.3",
+      "language": "fr-en",
+      "descriptionFr": "Six rôles génériques issus des modèles et nombres de canaux d'un XML 2.1.0, sans données de production ; réservés aux projets XML 2.1.0.",
+      "descriptionEn": "Six generic roles based on model names and channel counts from an XML 2.1.0 file, without production data; for XML 2.1.0 projects only."
+    }
+  ]
+}
