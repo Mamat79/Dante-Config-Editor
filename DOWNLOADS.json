@@ -1,14 +1,14 @@
 {
   "product": "Dante Config Editor",
   "edition": "v2027",
-  "latestRelease": "v2027.3.5",
+  "latestRelease": "v2027.3.6",
   "platforms": {
     "windowsX64": {
-      "version": "2027.3.5",
-      "releaseUrl": "https://github.com/Mamat79/Dante-Config-Editor/releases/tag/v2027.3.5",
-      "downloadUrl": "https://github.com/Mamat79/Dante-Config-Editor/releases/download/v2027.3.5/DanteConfigEditor2027_Installer.exe",
-      "bytes": 103054878,
-      "sha256": "ca77118ec0a17025f03255ba6afbc95295c7338e56e8e80b6bf8a9f9fdb5a281"
+      "version": "2027.3.6",
+      "releaseUrl": "https://github.com/Mamat79/Dante-Config-Editor/releases/tag/v2027.3.6",
+      "downloadUrl": "https://github.com/Mamat79/Dante-Config-Editor/releases/download/v2027.3.6/DanteConfigEditor2027_Installer.exe",
+      "bytes": 103053660,
+      "sha256": "e3c31ae870da2d603ab56e19f24712313ada6c1e70be05f8b43e1a1f073a59c6"
     },
     "macOSAppleSilicon": {
       "version": "2027.3.3",
