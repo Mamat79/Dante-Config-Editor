@@ -1,28 +1,28 @@
 {
   "product": "Dante Config Editor",
   "edition": "v2027",
-  "latestRelease": "v2027.3.6",
+  "latestRelease": "v2027.3.7",
   "platforms": {
     "windowsX64": {
-      "version": "2027.3.6",
-      "releaseUrl": "https://github.com/Mamat79/Dante-Config-Editor/releases/tag/v2027.3.6",
-      "downloadUrl": "https://github.com/Mamat79/Dante-Config-Editor/releases/download/v2027.3.6/DanteConfigEditor2027_Installer.exe",
-      "bytes": 103053660,
-      "sha256": "e3c31ae870da2d603ab56e19f24712313ada6c1e70be05f8b43e1a1f073a59c6"
+      "version": "2027.3.7",
+      "releaseUrl": "https://github.com/Mamat79/Dante-Config-Editor/releases/tag/v2027.3.7",
+      "downloadUrl": "https://github.com/Mamat79/Dante-Config-Editor/releases/download/v2027.3.7/DanteConfigEditor2027_Installer.exe",
+      "bytes": 103045592,
+      "sha256": "5f4cf63d0b2ec215a7d18e612fde9b4397090fe865f58b2a2eb59ee53bcd7e17"
     },
     "macOSAppleSilicon": {
-      "version": "2027.3.3",
-      "releaseUrl": "https://github.com/Mamat79/Dante-Config-Editor/releases/tag/v2027.3.3",
-      "downloadUrl": "https://github.com/Mamat79/Dante-Config-Editor/releases/download/v2027.3.3/DanteConfigEditor2027_macOS_AppleSilicon.dmg",
-      "bytes": 142958789,
-      "sha256": "a1600f8827bf954f33c76d4dbe1d7796d747305e0c7477da4896cdc747a3ae3a"
+      "version": "2027.3.7",
+      "releaseUrl": "https://github.com/Mamat79/Dante-Config-Editor/releases/tag/v2027.3.7",
+      "downloadUrl": "https://github.com/Mamat79/Dante-Config-Editor/releases/download/v2027.3.7/DanteConfigEditor2027_macOS_AppleSilicon.dmg",
+      "bytes": 140976314,
+      "sha256": "606c98c07e842c3a781c6d1de5524eeba97b9ebeb846b3d947141f7dfbb9ef47"
     },
     "macOSIntel": {
-      "version": "2027.3.3",
-      "releaseUrl": "https://github.com/Mamat79/Dante-Config-Editor/releases/tag/v2027.3.3",
-      "downloadUrl": "https://github.com/Mamat79/Dante-Config-Editor/releases/download/v2027.3.3/DanteConfigEditor2027_macOS_Intel.dmg",
-      "bytes": 150020439,
-      "sha256": "85f1168aa5806ecae4840e35c45e1b698aba6684b223cb3845e42499359bfe27"
+      "version": "2027.3.7",
+      "releaseUrl": "https://github.com/Mamat79/Dante-Config-Editor/releases/tag/v2027.3.7",
+      "downloadUrl": "https://github.com/Mamat79/Dante-Config-Editor/releases/download/v2027.3.7/DanteConfigEditor2027_macOS_Intel.dmg",
+      "bytes": 150215769,
+      "sha256": "9a8738011b904218abfe6449b2f14cdfd9e4b969967d355e4247720119cb22e9"
     }
   }
 }

@@ -1,0 +1,18 @@
+# Dante Config Editor 2027.3.7 · MACOS
+
+Source `9b8fb894d57ca5103f1e546bb6ea26e07794ae4e`
+
+Démarrage Apple Silicon depuis le DMG et simulation vérifiés. Contrôle statique Intel uniquement. Aucun essai sur un réseau Dante physique pour cette version.
+
+Apple Silicon launched from the disk image with simulated network checks. Static Intel checks only. No physical Dante network tested for this version.
+
+```text
+606c98c07e842c3a781c6d1de5524eeba97b9ebeb846b3d947141f7dfbb9ef47  DanteConfigEditor2027_macOS_AppleSilicon.dmg
+3d0cd918bf99fef88d63a81ddb2f76a439f35181ad2e22d233306cf73a6d575b  DanteConfigEditor2027_macOS_AppleSilicon.dmg.sha256
+9a8738011b904218abfe6449b2f14cdfd9e4b969967d355e4247720119cb22e9  DanteConfigEditor2027_macOS_Intel.dmg
+f846d2569b22997d732dd7e7b3e04251b4b6d03d0342fa8301bf6ae79e3b9b52  DanteConfigEditor2027_macOS_Intel.dmg.sha256
+9d99fef282090d2c780fbddbf6456e86a407064e66ed7b77955871e93c35798c  Notice_DanteConfigEditor_macOS_FR.pdf
+d39d74879e5a9553a58a928caed571f06cafd496d8a2db39540003d10147aedd  QuickStart_DanteConfigEditor_macOS_FR.pdf
+52ff5cdd84e0177947d153731410a9232f7a11e1740dc7bbb4e11b491dc59286  Notice_DanteConfigEditor_macOS_EN.pdf
+cae8608bc318e5eca52f2495d9d0954acd908d78b84c17725cfd5ce767cb8ff6  QuickStart_DanteConfigEditor_macOS_EN.pdf
+```

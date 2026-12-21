@@ -1,0 +1,16 @@
+# Dante Config Editor 2027.3.7 · WINDOWS
+
+Source `b81160b7191ea72f671581e7087dbf34e9e07ad0`
+
+Démarrage Windows hors ligne et moteur en simulation vérifiés. Les 252 contrôles du parcours Windows ont réussi. Aucun essai sur un réseau Dante physique pour cette version.
+
+Offline Windows startup, simulation and 252 workflow checks passed. No physical Dante network tested for this version.
+
+```text
+5f4cf63d0b2ec215a7d18e612fde9b4397090fe865f58b2a2eb59ee53bcd7e17  DanteConfigEditor2027_Installer.exe
+a98f83e875e8e8b98f0e4456efc31aa6e4ea30461b6f8b4db9c54e545641a0f3  DanteConfigEditor2027_Installer.exe.sha256
+baf0ae85248aebbd03cf8038ecdba0fa6a54875577530bfdf90b43da3206328f  Notice_DanteConfigEditorV3_EN.pdf
+21030a1a0461170f5064aa5f0b3772138ceee6626115e10404d795695d454f1e  Notice_DanteConfigEditorV3_FR.pdf
+5588d2dfd8f1abc72349e71c7842c4bb1a1d38cd185d409f4f5829390f69b785  QuickStart_DanteConfigEditorV3_EN.pdf
+38915692c6156ba4a21387ba6fbc3c933784fee3226799026925a61915229a92  QuickStart_DanteConfigEditorV3_FR.pdf
+```

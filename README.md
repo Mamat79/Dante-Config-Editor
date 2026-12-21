@@ -1,6 +1,8 @@
 # Dante Config Editor
 
-**Windows 2027.3.6 et macOS 2027.3.3 — préparation hors ligne, patch Dante en ligne et mode mixte.** [Installateurs et SHA-256](https://github.com/Mamat79/Dante-Config-Editor/releases/tag/v2027.3.6) · [Notes](RELEASE_NOTES_2027.3.6.md)
+**Windows 2027.3.7 et macOS 2027.3.7 — préparation hors ligne, patch Dante en ligne et mode mixte.** [Installateurs et SHA-256](https://github.com/Mamat79/Dante-Config-Editor/releases/tag/v2027.3.7) · [Notes](RELEASE_NOTES_2027.3.7.md)
+
+Cliquez sur **Hors ligne** pour sélectionner une interface ou lancer une simulation. Le compteur donne accès au choix des machines. Les transferts entre le projet et le réseau demandent une validation.
 
 La grille réunit le projet XML et les appareils détectés. Le patch direct et la synchronisation sur demande sont disponibles sur Windows et macOS 15 ou ultérieur. La qualification du réseau Mac a été réalisée en simulation sur Apple Silicon. L’exécution native Intel et les appareils Dante physiques restent à vérifier.
 
@@ -18,25 +20,25 @@ depuis la banque.
 
 **Essai gratuit de 30 jours** à partir du premier lancement de 2027.3. Activez ensuite une licence permanente à **79 € TTC**, en paiement unique. Une licence DCE valide déjà activée reste utilisable. L’activation initiale d’un code V2 nécessite Internet. Après activation, vous pouvez travailler hors ligne.
 
-**Windows 2027.3.6 ; macOS Apple Silicon/Intel 2027.3.3 ; qualification propre à chaque plateforme.**
+**Windows 2027.3.7 ; macOS Apple Silicon/Intel 2027.3.7 ; qualification propre à chaque plateforme.**
 
 | Plateforme | Téléchargement direct |
 | --- | --- |
-| Windows 11 x64 | [Installateur autonome 2027.3.6 `.exe`](https://github.com/Mamat79/Dante-Config-Editor/releases/download/v2027.3.6/DanteConfigEditor2027_Installer.exe) |
-| macOS Apple Silicon | [Image disque `.dmg`](https://github.com/Mamat79/Dante-Config-Editor/releases/download/v2027.3.3/DanteConfigEditor2027_macOS_AppleSilicon.dmg) |
-| macOS Intel | [Image disque `.dmg`](https://github.com/Mamat79/Dante-Config-Editor/releases/download/v2027.3.3/DanteConfigEditor2027_macOS_Intel.dmg) |
-| Contrôle des téléchargements | [Windows SHA-256](https://github.com/Mamat79/Dante-Config-Editor/releases/download/v2027.3.6/SHA256SUMS-2027.3.6-Windows.txt) · [Mac ARM SHA-256](https://github.com/Mamat79/Dante-Config-Editor/releases/download/v2027.3.3/DanteConfigEditor2027_macOS_AppleSilicon.dmg.sha256) · [Mac Intel SHA-256](https://github.com/Mamat79/Dante-Config-Editor/releases/download/v2027.3.3/DanteConfigEditor2027_macOS_Intel.dmg.sha256) |
+| Windows 11 x64 | [Installateur autonome 2027.3.7 `.exe`](https://github.com/Mamat79/Dante-Config-Editor/releases/download/v2027.3.7/DanteConfigEditor2027_Installer.exe) |
+| macOS Apple Silicon | [Image disque `.dmg`](https://github.com/Mamat79/Dante-Config-Editor/releases/download/v2027.3.7/DanteConfigEditor2027_macOS_AppleSilicon.dmg) |
+| macOS Intel | [Image disque `.dmg`](https://github.com/Mamat79/Dante-Config-Editor/releases/download/v2027.3.7/DanteConfigEditor2027_macOS_Intel.dmg) |
+| Contrôle des téléchargements | [Windows SHA-256](https://github.com/Mamat79/Dante-Config-Editor/releases/download/v2027.3.7/SHA256SUMS-2027.3.7-Windows.txt) · [Mac ARM SHA-256](https://github.com/Mamat79/Dante-Config-Editor/releases/download/v2027.3.7/DanteConfigEditor2027_macOS_AppleSilicon.dmg.sha256) · [Mac Intel SHA-256](https://github.com/Mamat79/Dante-Config-Editor/releases/download/v2027.3.7/DanteConfigEditor2027_macOS_Intel.dmg.sha256) |
 | Projet StageFlow facultatif | [StageFlow](https://github.com/Mamat79/StageFlow) |
 
-Les PDF ci-dessous correspondent à Windows 2027.3.6 et macOS 2027.3.3 ; les PDF macOS sont identiques aux guides des deux DMG qualifiés.
+Les PDF ci-dessous correspondent à Windows 2027.3.7 et macOS 2027.3.7 ; les PDF macOS sont identiques aux guides des deux DMG qualifiés.
 
 | Découvrir Dante Config Editor | Français | English |
 | --- | --- | --- |
 | Présentation historique 2027.2.4 | [Vidéo MP4](https://github.com/Mamat79/Dante-Config-Editor/releases/download/v2027.3.1/dante-config-editor-presentation-historique-v2027.2.4-fr.mp4) | [MP4 video](https://github.com/Mamat79/Dante-Config-Editor/releases/download/v2027.3.1/dante-config-editor-presentation-historique-v2027.2.4-en.mp4) |
-| Démarrage rapide Windows | [PDF français](https://github.com/Mamat79/Dante-Config-Editor/releases/download/v2027.3.6/QuickStart_DanteConfigEditorV3_FR.pdf) | [English PDF](https://github.com/Mamat79/Dante-Config-Editor/releases/download/v2027.3.6/QuickStart_DanteConfigEditorV3_EN.pdf) |
-| Notice complète Windows | [PDF français](https://github.com/Mamat79/Dante-Config-Editor/releases/download/v2027.3.6/Notice_DanteConfigEditorV3_FR.pdf) | [English PDF](https://github.com/Mamat79/Dante-Config-Editor/releases/download/v2027.3.6/Notice_DanteConfigEditorV3_EN.pdf) |
-| Démarrage rapide macOS | [PDF français](https://github.com/Mamat79/Dante-Config-Editor/releases/download/v2027.3.3/QuickStart_DanteConfigEditor_macOS_FR.pdf) | [English PDF](https://github.com/Mamat79/Dante-Config-Editor/releases/download/v2027.3.3/QuickStart_DanteConfigEditor_macOS_EN.pdf) |
-| Notice complète macOS | [PDF français](https://github.com/Mamat79/Dante-Config-Editor/releases/download/v2027.3.3/Notice_DanteConfigEditor_macOS_FR.pdf) | [English PDF](https://github.com/Mamat79/Dante-Config-Editor/releases/download/v2027.3.3/Notice_DanteConfigEditor_macOS_EN.pdf) |
+| Démarrage rapide Windows | [PDF français](https://github.com/Mamat79/Dante-Config-Editor/releases/download/v2027.3.7/QuickStart_DanteConfigEditorV3_FR.pdf) | [English PDF](https://github.com/Mamat79/Dante-Config-Editor/releases/download/v2027.3.7/QuickStart_DanteConfigEditorV3_EN.pdf) |
+| Notice complète Windows | [PDF français](https://github.com/Mamat79/Dante-Config-Editor/releases/download/v2027.3.7/Notice_DanteConfigEditorV3_FR.pdf) | [English PDF](https://github.com/Mamat79/Dante-Config-Editor/releases/download/v2027.3.7/Notice_DanteConfigEditorV3_EN.pdf) |
+| Démarrage rapide macOS | [PDF français](https://github.com/Mamat79/Dante-Config-Editor/releases/download/v2027.3.7/QuickStart_DanteConfigEditor_macOS_FR.pdf) | [English PDF](https://github.com/Mamat79/Dante-Config-Editor/releases/download/v2027.3.7/QuickStart_DanteConfigEditor_macOS_EN.pdf) |
+| Notice complète macOS | [PDF français](https://github.com/Mamat79/Dante-Config-Editor/releases/download/v2027.3.7/Notice_DanteConfigEditor_macOS_FR.pdf) | [English PDF](https://github.com/Mamat79/Dante-Config-Editor/releases/download/v2027.3.7/Notice_DanteConfigEditor_macOS_EN.pdf) |
 | Guide commun de la suite SiLeMI/O | [PDF français](manuals/Guide-Suite-SiLeMIO-FR.pdf) | [English PDF](manuals/SiLeMIO-Suite-Guide-EN.pdf) |
 
 Les vidéos présentent les principes du logiciel. Les notices actuelles décrivent
@@ -67,9 +69,9 @@ Les XML générés par cette génération ont été importés avec succès dans 
 Controller par le mainteneur. Des tests structurels, sémantiques et de
 non-régression complètent ces essais réels.
 
-## Qualification macOS 2027.3.3
+## Qualification macOS 2027.3.7
 
-[Contrôles Mac et limites](QUALIFICATION-MACOS-2027.3.3.md).
+[Contrôles Mac et limites](QUALIFICATION-MACOS-2027.3.7.md).
 
 ## Bien démarrer
 
